@@ -1,0 +1,29 @@
+[project]
+name = "gcp-ops-scripts"
+version = "1.0.0"
+description = "Operational scripts for GCP: IAM audit, snapshot lifecycle, idle-resource discovery"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Danylo Kochetov" }]
+requires-python = ">=3.11"
+dependencies = [
+    "google-cloud-compute>=1.19,<2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.6",
+    "mypy>=1.11",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+ignore_missing_imports = true

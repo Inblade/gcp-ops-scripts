@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Tooling caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Credentials — never commit
+*.json.key
+service-account*.json
+.env
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
